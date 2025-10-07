@@ -1,2 +1,2 @@
-# Informatica--en-Communicatiewetenschappen
+# Informatica-en-Communicatiewetenschappen
 Course on communication technology
